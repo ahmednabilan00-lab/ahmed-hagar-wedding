@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171714">
+<title>Ahmed & Hagar | Wedding Invitation</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;500;600&family=Tajawal:wght@300;400;500;700&display=swap');
+:root{--bg:#fff8f3;--gold:#b88955;--cream:#604b43;--muted:#8b7770;--blush:#f6e2dc;--sage:#dfe8dc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:'Tajawal',sans-serif}
+body:before{content:"";position:fixed;inset:12px;border:1px solid rgba(184,137,85,.42);pointer-events:none;z-index:5}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:55px 22px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 38%,#fff 0,#fff4ed 43%,#f4e3dc 100%)}
+.hero:before,.hero:after{content:"";position:absolute;width:310px;height:310px;border:1px solid rgba(184,137,85,.25);border-radius:50%;transform:rotate(35deg)}
+.hero:before{top:-190px;right:-140px}.hero:after{bottom:-210px;left:-150px}
+.hero-inner{max-width:720px;position:relative;z-index:1;animation:rise 1.3s ease both}
+.eyebrow{letter-spacing:5px;color:var(--gold);font:500 13px 'Cormorant Garamond',serif;text-transform:uppercase}
+.ornament{color:var(--gold);font-size:26px;margin:22px 0}
+.names{font:500 clamp(48px,10vw,88px)/1.15 'Cormorant Garamond',serif;color:var(--cream);direction:ltr}
+.amp{color:var(--gold);font-style:italic;padding:0 10px}
+.arabic{font:400 23px 'Amiri',serif;color:var(--muted);margin-top:22px}
+.date{font:500 18px 'Cormorant Garamond',serif;letter-spacing:3px;color:var(--gold);margin-top:24px;direction:ltr}
+.open{margin-top:42px;border:1px solid var(--gold);background:rgba(255,255,255,.45);color:var(--cream);padding:14px 30px;font:500 14px 'Tajawal';letter-spacing:1px;cursor:pointer;transition:.3s}
+.open:hover{background:var(--gold);color:#fff}
+section{padding:85px 22px;text-align:center}.wrap{max-width:760px;margin:auto}
+.kicker{font:500 13px 'Cormorant Garamond',serif;color:var(--gold);letter-spacing:4px;text-transform:uppercase}
+h2{font:400 34px 'Amiri',serif;margin:13px 0 22px;color:var(--cream)}
+.copy{font:400 18px/2 'Amiri',serif;color:var(--muted);max-width:600px;margin:0 auto}
+.rule{width:70px;height:1px;background:var(--gold);margin:28px auto}
+.details{background:linear-gradient(145deg,#f9e9e3 0%,#f7f0e5 52%,#e9efe5 100%)}
+.detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:35px}
+.detail{background:rgba(255,255,255,.48);border:1px solid rgba(184,137,85,.38);padding:27px 15px;min-height:145px;display:flex;flex-direction:column;justify-content:center}
+.detail small{color:var(--gold);font-size:13px;letter-spacing:2px}.detail strong{font:400 22px 'Amiri',serif;margin-top:12px}
+.venue{grid-column:1/-1}
+.countdown{display:flex;justify-content:center;gap:13px;direction:ltr;margin:34px auto 0;flex-wrap:wrap}
+.unit{border:1px solid rgba(184,137,85,.42);width:105px;padding:16px 8px}
+.unit b{display:block;font:500 35px 'Cormorant Garamond',serif;color:var(--gold)}.unit span{font-size:12px;color:var(--muted)}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}
+a.btn{display:inline-block;text-decoration:none;padding:13px 23px;border:1px solid var(--gold);color:var(--cream);transition:.25s}
+a.btn.primary{background:var(--gold);color:#fff}a.btn:hover{transform:translateY(-2px)}
+footer{padding:35px 20px 55px;text-align:center;color:#9a8175;font:14px 'Cormorant Garamond',serif;letter-spacing:2px}
+.hidden-content{display:none}.fade{opacity:0;transform:translateY(20px);transition:opacity .8s,transform .8s}.fade.visible{opacity:1;transform:none}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@media(max-width:520px){.detail-grid{grid-template-columns:1fr}.venue{grid-column:auto}.unit{width:calc(25% - 10px);min-width:68px}.unit b{font-size:29px}section{padding:70px 20px}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+ <div class="hero-inner">
+  <div class="eyebrow">YOU ARE INVITED TO CELEBRATE</div>
+  <div class="ornament">✦　❦　✦</div>
+  <div class="names">Ahmed <span class="amp">&</span> Hagar</div>
+  <div class="arabic">بكل الحب، يسعدنا دعوتكم لمشاركتنا أجمل أيام العمر</div>
+  <div class="date">26 MARCH 2027</div>
+  <button class="open" id="openInvite">افتح الدعوة ↓</button>
+ </div>
+</header>
+<main id="invitation" class="hidden-content">
+ <section>
+  <div class="wrap fade">
+   <div class="kicker">A beautiful beginning</div>
+   <h2>فرحتنا تكمل بوجودكم</h2>
+   <div class="rule"></div>
+   <p class="copy">بكل الحب والسعادة، نتشرف بدعوتكم لحضور حفل زفافنا، ومشاركتنا لحظات الفرح وبداية حكاية جديدة. وجودكم هو أجمل هدية.</p>
+   <div class="ornament">❦</div>
+  </div>
+ </section>
+ <section class="details">
+  <div class="wrap fade">
+   <div class="kicker">Save the date</div>
+   <h2>موعدنا مع الفرحة</h2>
+   <div class="detail-grid">
+    <div class="detail"><small>DATE</small><strong>الجمعة، 26 مارس 2027</strong></div>
+    <div class="detail"><small>TIME</small><strong>يسعدنا حضوركم</strong></div>
+    <div class="detail venue"><small>VENUE</small><strong>Lumira<br>دار الإشارة – ألماظة</strong></div>
+   </div>
+   <div class="countdown" aria-label="الوقت المتبقي">
+    <div class="unit"><b id="days">000</b><span>يوم</span></div>
+    <div class="unit"><b id="hours">00</b><span>ساعة</span></div>
+    <div class="unit"><b id="minutes">00</b><span>دقيقة</span></div>
+    <div class="unit"><b id="seconds">00</b><span>ثانية</span></div>
+   </div>
+   <div class="actions">
+    <a class="btn primary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Lumira+Dar+El+Eshara+Almaza+Cairo">افتح موقع القاعة على الخريطة</a>
+    <a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ahmed%20%26%20Hagar%20Wedding&dates=20270326T170000/20270326T220000&details=Wedding%20celebration&location=Lumira%20-%20Dar%20El%20Eshara%2C%20Almaza">أضف الموعد للتقويم</a>
+   </div>
+  </div>
+ </section>
+ <section>
+  <div class="wrap fade">
+   <div class="ornament">✧</div>
+   <h2>في انتظاركم بكل الحب</h2>
+   <p class="copy">Ahmed & Hagar</p>
+   <div class="rule"></div>
+   <p class="copy" style="font-size:15px">شكرًا لأنكم جزء من حكايتنا</p>
+  </div>
+ </section>
+</main>
+<footer>WITH LOVE · AHMED & HAGAR · 2027</footer>
+<script>
+const btn=document.getElementById('openInvite'), main=document.getElementById('invitation');
+btn.addEventListener('click',()=>{main.classList.remove('hidden-content');main.scrollIntoView({behavior:'smooth'});btn.textContent='الدعوة مفتوحة ♥';btn.disabled=true;});
+const target=new Date('2027-03-26T19:00:00+02:00').getTime();
+function tick(){let d=Math.max(0,target-Date.now());const vals={days:Math.floor(d/86400000),hours:Math.floor(d/3600000)%24,minutes:Math.floor(d/60000)%60,seconds:Math.floor(d/1000)%60};Object.entries(vals).forEach(([k,v])=>document.getElementById(k).textContent=String(v).padStart(k==='days'?3:2,'0'))}
+tick();setInterval(tick,1000);
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});
+document.querySelectorAll('.fade').forEach(el=>observer.observe(el));
+</script>
+</body></html>
